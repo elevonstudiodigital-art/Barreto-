@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustração de quarto com guarda-roupa sob medida">
+  <defs>
+    <linearGradient id="qw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f1e8"/><stop offset="1" stop-color="#efe6d8"/></linearGradient>
+    <linearGradient id="qwood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ddc6ad"/><stop offset="1" stop-color="#c9a986"/></linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#qw)"/>
+  <rect y="440" width="800" height="160" fill="#e6d8c4"/>
+  <rect y="440" width="800" height="6" fill="#d8c5a9"/>
+  <!-- wardrobe -->
+  <rect x="60" y="120" width="250" height="330" rx="8" fill="url(#qwood)" stroke="#b89a73" stroke-width="2"/>
+  <line x1="143" y1="120" x2="143" y2="450" stroke="#b89a73" stroke-width="2"/>
+  <line x1="226" y1="120" x2="226" y2="450" stroke="#b89a73" stroke-width="2"/>
+  <rect x="128" y="270" width="8" height="40" rx="4" fill="#8a6643"/>
+  <rect x="233" y="270" width="8" height="40" rx="4" fill="#8a6643"/>
+  <!-- bed -->
+  <rect x="360" y="300" width="380" height="40" rx="8" fill="#cdb79b"/>
+  <rect x="360" y="250" width="120" height="90" rx="8" fill="#bda988"/>
+  <rect x="380" y="320" width="360" height="120" rx="10" fill="#ffffff" stroke="#e7dccb" stroke-width="2"/>
+  <rect x="400" y="300" width="110" height="48" rx="10" fill="#f1e8da"/>
+  <rect x="520" y="300" width="110" height="48" rx="10" fill="#f1e8da"/>
+  <path d="M380 360 q180 36 360 0 v20 q-180 30 -360 0z" fill="#ede2d0"/>
+  <!-- pendant -->
+  <line x1="640" y1="120" x2="640" y2="180" stroke="#c9a986" stroke-width="3"/>
+  <path d="M615 180 h50 l-12 26 h-26z" fill="#a07a52"/>
+  <!-- rug -->
+  <ellipse cx="540" cy="470" rx="180" ry="26" fill="#e0cdb1" opacity=".7"/>
+  <!-- plant -->
+  <rect x="690" y="380" width="40" height="60" rx="6" fill="#bca07c"/>
+  <path d="M710 380 q-30 -50 -8 -84 M710 380 q30 -46 6 -80 M710 380 q0 -56 0 -90" fill="none" stroke="#9bbf94" stroke-width="4"/>
+</svg>

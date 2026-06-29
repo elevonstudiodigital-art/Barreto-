@@ -246,11 +246,11 @@ ul { list-style: none; }
   position: absolute;
   top: 0; right: 0; bottom: 0;
   width: 46%;
-  background-image: linear-gradient(90deg, var(--white) 0%, transparent 22%),
-    url("https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1100&q=80");
+  background-image: linear-gradient(90deg, var(--cream) 0%, transparent 30%),
+    url("images/hero.svg");
   background-size: cover;
   background-position: center;
-  opacity: 0.9;
+  opacity: 1;
   -webkit-mask-image: linear-gradient(90deg, transparent, #000 28%);
   mask-image: linear-gradient(90deg, transparent, #000 28%);
 }
@@ -451,13 +451,22 @@ ul { list-style: none; }
 
 /* ---------- CTA band ---------- */
 .cta-band {
+  position: relative;
   background:
-    linear-gradient(115deg, rgba(138, 102, 67, 0.94), rgba(160, 122, 82, 0.88)),
-    url("https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1400&q=80");
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
+    radial-gradient(900px 400px at 15% 20%, rgba(221, 198, 173, 0.35), transparent 60%),
+    radial-gradient(700px 360px at 90% 90%, rgba(44, 42, 39, 0.18), transparent 60%),
+    linear-gradient(120deg, var(--brown-deep) 0%, var(--brown) 55%, #b98f63 100%);
+  overflow: hidden;
 }
+.cta-band::before,
+.cta-band::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 255, 255, 0.12);
+}
+.cta-band::before { width: 280px; height: 280px; top: -90px; right: -60px; }
+.cta-band::after { width: 200px; height: 200px; bottom: -80px; left: 8%; }
 .cta-band__inner {
   text-align: center;
   padding: 86px 24px;

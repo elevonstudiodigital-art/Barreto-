@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustração de banheiro planejado">
+  <defs>
+    <linearGradient id="bw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f1e8"/><stop offset="1" stop-color="#efe6d8"/></linearGradient>
+    <linearGradient id="bwood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ddc6ad"/><stop offset="1" stop-color="#c9a986"/></linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bw)"/>
+  <rect y="450" width="800" height="150" fill="#e6d8c4"/>
+  <rect y="450" width="800" height="6" fill="#d8c5a9"/>
+  <!-- subway tiles -->
+  <g fill="#ffffff" stroke="#ece0cc" stroke-width="2">
+    <rect x="250" y="90" width="300" height="36"/><rect x="250" y="128" width="300" height="36"/>
+  </g>
+  <!-- mirror -->
+  <rect x="300" y="180" width="200" height="150" rx="14" fill="#eef3f1" stroke="#cdb79b" stroke-width="6"/>
+  <path d="M320 300 l40 -60 30 40 30 -50 40 70z" fill="#e2ece9" opacity=".6"/>
+  <!-- vanity cabinet -->
+  <rect x="270" y="360" width="260" height="90" rx="8" fill="url(#bwood)" stroke="#b89a73" stroke-width="2"/>
+  <line x1="400" y1="360" x2="400" y2="450" stroke="#b89a73" stroke-width="2"/>
+  <rect x="370" y="400" width="8" height="22" rx="4" fill="#8a6643"/>
+  <rect x="422" y="400" width="8" height="22" rx="4" fill="#8a6643"/>
+  <!-- countertop + sink -->
+  <rect x="260" y="346" width="280" height="16" rx="6" fill="#efe7da" stroke="#e0d2bc" stroke-width="2"/>
+  <ellipse cx="400" cy="354" rx="46" ry="9" fill="#dccbb2"/>
+  <line x1="400" y1="320" x2="400" y2="345" stroke="#bda988" stroke-width="5"/>
+  <!-- shelves -->
+  <rect x="590" y="200" width="120" height="10" rx="4" fill="url(#bwood)"/>
+  <rect x="590" y="260" width="120" height="10" rx="4" fill="url(#bwood)"/>
+  <rect x="610" y="178" width="14" height="22" rx="2" fill="#bfa884"/>
+  <circle cx="660" cy="190" r="9" fill="#fff" stroke="#d8c5a9" stroke-width="2"/>
+  <rect x="640" y="240" width="14" height="20" rx="2" fill="#a07a52"/>
+  <!-- towel -->
+  <rect x="120" y="300" width="14" height="120" rx="6" fill="#e7dccb"/>
+  <rect x="98" y="294" width="6" height="40" rx="3" fill="#cdb79b"/>
+</svg>

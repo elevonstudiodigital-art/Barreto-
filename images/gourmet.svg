@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustração de área gourmet planejada">
+  <defs>
+    <linearGradient id="gw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f1e8"/><stop offset="1" stop-color="#efe6d8"/></linearGradient>
+    <linearGradient id="gwood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ddc6ad"/><stop offset="1" stop-color="#c9a986"/></linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#gw)"/>
+  <rect y="450" width="800" height="150" fill="#e6d8c4"/>
+  <rect y="450" width="800" height="6" fill="#d8c5a9"/>
+  <!-- slatted backsplash -->
+  <rect x="120" y="90" width="430" height="90" rx="6" fill="#d3b894"/>
+  <g fill="#b89a73" opacity=".5"><rect x="135" y="98" width="6" height="74"/><rect x="160" y="98" width="6" height="74"/><rect x="185" y="98" width="6" height="74"/><rect x="210" y="98" width="6" height="74"/><rect x="235" y="98" width="6" height="74"/><rect x="260" y="98" width="6" height="74"/></g>
+  <!-- grill -->
+  <rect x="360" y="100" width="160" height="70" rx="6" fill="#ffffff" stroke="#e3d6c2" stroke-width="2"/>
+  <rect x="375" y="118" width="130" height="36" rx="4" fill="#3a3733"/>
+  <line x1="385" y1="128" x2="495" y2="128" stroke="#5a564f" stroke-width="2"/>
+  <line x1="385" y1="138" x2="495" y2="138" stroke="#5a564f" stroke-width="2"/>
+  <line x1="385" y1="148" x2="495" y2="148" stroke="#5a564f" stroke-width="2"/>
+  <!-- upper cabinet -->
+  <rect x="600" y="100" width="130" height="80" rx="6" fill="#ffffff" stroke="#e3d6c2" stroke-width="2"/>
+  <line x1="665" y1="108" x2="665" y2="172" stroke="#ece0cc" stroke-width="2"/>
+  <!-- island counter -->
+  <rect x="160" y="300" width="480" height="20" rx="6" fill="#efe7da" stroke="#e0d2bc" stroke-width="2"/>
+  <rect x="180" y="320" width="440" height="130" rx="8" fill="url(#gwood)"/>
+  <line x1="320" y1="320" x2="320" y2="450" stroke="#b89a73" stroke-width="2"/>
+  <line x1="470" y1="320" x2="470" y2="450" stroke="#b89a73" stroke-width="2"/>
+  <rect x="240" y="378" width="36" height="6" rx="3" fill="#fff" opacity=".8"/>
+  <rect x="380" y="378" width="36" height="6" rx="3" fill="#fff" opacity=".8"/>
+  <rect x="525" y="378" width="36" height="6" rx="3" fill="#fff" opacity=".8"/>
+  <!-- stools -->
+  <g fill="#cdb79b" stroke="#b89a73" stroke-width="2">
+    <rect x="250" y="340" width="50" height="14" rx="7"/><rect x="270" y="354" width="10" height="60"/>
+    <rect x="380" y="340" width="50" height="14" rx="7"/><rect x="400" y="354" width="10" height="60"/>
+    <rect x="510" y="340" width="50" height="14" rx="7"/><rect x="530" y="354" width="10" height="60"/>
+  </g>
+  <!-- pendant lights -->
+  <line x1="280" y1="180" x2="280" y2="230" stroke="#a07a52" stroke-width="3"/>
+  <path d="M262 230 h36 l-8 22 h-20z" fill="#bfa884"/>
+  <line x1="420" y1="180" x2="420" y2="230" stroke="#a07a52" stroke-width="3"/>
+  <path d="M402 230 h36 l-8 22 h-20z" fill="#bfa884"/>
+</svg>

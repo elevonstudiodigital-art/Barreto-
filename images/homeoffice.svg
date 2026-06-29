@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustração de escritório home office planejado">
+  <defs>
+    <linearGradient id="ow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f1e8"/><stop offset="1" stop-color="#efe6d8"/></linearGradient>
+    <linearGradient id="owood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ddc6ad"/><stop offset="1" stop-color="#c9a986"/></linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#ow)"/>
+  <rect y="450" width="800" height="150" fill="#e6d8c4"/>
+  <rect y="450" width="800" height="6" fill="#d8c5a9"/>
+  <!-- shelves -->
+  <rect x="90" y="110" width="320" height="12" rx="4" fill="url(#owood)"/>
+  <rect x="90" y="180" width="320" height="12" rx="4" fill="url(#owood)"/>
+  <rect x="110" y="128" width="14" height="52" rx="2" fill="#bfa884"/>
+  <rect x="132" y="135" width="14" height="45" rx="2" fill="#a07a52"/>
+  <rect x="154" y="140" width="14" height="40" rx="2" fill="#cdb79b"/>
+  <circle cx="360" cy="166" r="14" fill="#fff" stroke="#d8c5a9" stroke-width="2"/>
+  <rect x="300" y="150" width="40" height="30" rx="3" fill="#bfa884"/>
+  <!-- desk -->
+  <rect x="120" y="320" width="430" height="20" rx="6" fill="#efe7da" stroke="#e0d2bc" stroke-width="2"/>
+  <rect x="140" y="340" width="170" height="110" rx="6" fill="url(#owood)"/>
+  <line x1="225" y1="340" x2="225" y2="450" stroke="#b89a73" stroke-width="2"/>
+  <rect x="170" y="378" width="36" height="6" rx="3" fill="#fff" opacity=".8"/>
+  <rect x="248" y="378" width="36" height="6" rx="3" fill="#fff" opacity=".8"/>
+  <rect x="500" y="340" width="20" height="110" fill="#cdb79b"/>
+  <!-- monitor -->
+  <rect x="300" y="230" width="150" height="90" rx="6" fill="#2c2a27"/>
+  <rect x="308" y="238" width="134" height="74" rx="3" fill="#3a3733"/>
+  <rect x="365" y="320" width="20" height="14" fill="#bda988"/>
+  <rect x="345" y="334" width="60" height="8" rx="4" fill="#cdb79b"/>
+  <!-- chair -->
+  <rect x="350" y="380" width="80" height="70" rx="10" fill="#e7dccb" stroke="#dccbb2" stroke-width="2"/>
+  <rect x="380" y="450" width="10" height="30" fill="#bda988"/>
+  <!-- lamp -->
+  <line x1="160" y1="320" x2="180" y2="270" stroke="#a07a52" stroke-width="4"/>
+  <path d="M170 264 l28 0 -8 18 -12 0z" fill="#bfa884"/>
+  <!-- plant -->
+  <rect x="690" y="380" width="40" height="70" rx="6" fill="#bca07c"/>
+  <path d="M710 380 q-30 -50 -8 -86 M710 380 q30 -46 6 -82 M710 380 q0 -56 0 -92" fill="none" stroke="#9bbf94" stroke-width="4"/>
+</svg>

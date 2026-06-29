@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 920" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ambiente residencial planejado claro">
+  <defs>
+    <linearGradient id="hw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4ece0"/><stop offset="1" stop-color="#e9ddc9"/></linearGradient>
+    <linearGradient id="hwood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ddc6ad"/><stop offset="1" stop-color="#c6a37d"/></linearGradient>
+  </defs>
+  <rect width="760" height="920" fill="url(#hw)"/>
+  <rect y="640" width="760" height="280" fill="#e3d4bd"/>
+  <rect y="640" width="760" height="8" fill="#d3bf9f"/>
+
+  <!-- tall cabinetry -->
+  <rect x="80" y="150" width="210" height="490" rx="10" fill="url(#hwood)" stroke="#b89a73" stroke-width="2"/>
+  <line x1="185" y1="150" x2="185" y2="640" stroke="#b89a73" stroke-width="2"/>
+  <line x1="80" y1="395" x2="290" y2="395" stroke="#b89a73" stroke-width="2"/>
+  <rect x="168" y="280" width="9" height="46" rx="4" fill="#8a6643"/>
+  <rect x="193" y="280" width="9" height="46" rx="4" fill="#8a6643"/>
+  <rect x="168" y="455" width="9" height="46" rx="4" fill="#8a6643"/>
+  <rect x="193" y="455" width="9" height="46" rx="4" fill="#8a6643"/>
+
+  <!-- open shelves with objects -->
+  <rect x="340" y="210" width="330" height="14" rx="5" fill="url(#hwood)"/>
+  <rect x="340" y="320" width="330" height="14" rx="5" fill="url(#hwood)"/>
+  <circle cx="390" cy="196" r="16" fill="#fff" stroke="#d8c5a9" stroke-width="2"/>
+  <rect x="430" y="166" width="22" height="44" rx="3" fill="#bfa884"/>
+  <rect x="470" y="180" width="22" height="30" rx="3" fill="#a07a52"/>
+  <path d="M560 210 q-22 -40 -4 -70 M560 210 q22 -36 2 -66" fill="none" stroke="#9bbf94" stroke-width="5"/>
+  <rect x="548" y="178" width="24" height="32" rx="4" fill="#bca07c"/>
+  <rect x="360" y="300" width="60" height="34" rx="3" fill="#cdb79b"/>
+  <circle cx="470" cy="318" r="14" fill="#fff" stroke="#d8c5a9" stroke-width="2"/>
+  <rect x="600" y="288" width="22" height="46" rx="3" fill="#bfa884"/>
+
+  <!-- sideboard -->
+  <rect x="340" y="470" width="350" height="150" rx="10" fill="#ffffff" stroke="#e3d6c2" stroke-width="2"/>
+  <line x1="515" y1="470" x2="515" y2="620" stroke="#ece0cc" stroke-width="2"/>
+  <rect x="492" y="535" width="9" height="40" rx="4" fill="#a07a52"/>
+  <rect x="529" y="535" width="9" height="40" rx="4" fill="#a07a52"/>
+  <rect x="330" y="458" width="370" height="16" rx="6" fill="#efe7da" stroke="#e0d2bc" stroke-width="2"/>
+
+  <!-- pendant -->
+  <line x1="470" y1="60" x2="470" y2="120" stroke="#a07a52" stroke-width="4"/>
+  <path d="M442 120 h56 l-12 30 h-32z" fill="#bfa884"/>
+
+  <!-- vase on sideboard -->
+  <path d="M395 458 q18 -44 36 0 q-3 38 -36 0z" fill="#bca07c"/>
+  <path d="M413 458 v-58" stroke="#9bbf94" stroke-width="4"/>
+  <path d="M413 410 q-20 -10 -26 -30 M413 410 q20 -8 24 -28" fill="none" stroke="#9bbf94" stroke-width="4"/>
+</svg>
